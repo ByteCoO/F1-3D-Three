@@ -8,6 +8,16 @@
 
 ![Alpine GP 截图](alpine-gp-1796132200879.png)
 
+## 页面导航
+
+| 页面 | 描述 |
+|------|------|
+| `index.html` | Alpine GP · 瑞士山区纸艺 F1 立体剧场（主页） |
+| `app/f.html` | 飞机模拟城市（Three.js 程序化城市 + 飞机飞行） |
+| `app/w.html` | 威尼斯 3D 城市（Three.js 运河与建筑场景） |
+| `app/v1.html` | 旧版本预览 |
+| `Vs/index_V1.html` | F1 旧版本 |
+
 ## 特点
 
 - **纸艺视觉风格**：立体剧本折纸风格，带纹理边框与弹出动画
@@ -44,9 +54,13 @@ python -m http.server 8000
 
 ```
 3D-Website/
-├── index.html          # 主页面（含全部 Three.js 代码）
+├── index.html          # 主页面（F1 纸艺立体剧场）
+├── app/
+│   ├── f.html          # 飞机模拟城市
+│   ├── w.html          # 威尼斯 3D 城市
+│   └── v1.html         # 旧版本预览
 ├── Vs/
-│   └── index_V1.html   # 旧版本
+│   └── index_V1.html   # F1 旧版本
 ├── alpine-gp-1796132137078.png   # 截图 1
 ├── alpine-gp-1796132200879.png   # 截图 2
 └── README.md
